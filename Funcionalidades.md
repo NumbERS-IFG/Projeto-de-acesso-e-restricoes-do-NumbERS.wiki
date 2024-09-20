@@ -6,5 +6,3 @@ O software contará com as seguintes funcionalidades:
 
 - **Gerenciamento de Acesso:** Controle de entradas e saídas dos membros.
 - **Gestão de Atividades:** Registro e monitoramento de atividades.
-- **Gerenciamento de Projetos:** Criação e acompanhamento de projetos.
-- **Comunicação e Colaboração:** Fórum de discussão e notificações.
