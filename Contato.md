@@ -7,4 +7,4 @@ Para dúvidas e colaborações, entre em contato conosco:
 
 - **GitHub:** https://github.com/NumbERS-IFG
 - **Redes Sociais:** https://www.instagram.com/numbers_ifg/
-- **Linkedin:**(https://br.linkedin.com/in/numbers-ifg)
+- **Linkedin:**https://br.linkedin.com/in/numbers-ifg
