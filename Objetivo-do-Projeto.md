@@ -10,3 +10,9 @@ O **Projeto de Acesso e Restrições do NumbERS** tem como objetivos principais:
 - **Organizar Atividades:**
   - Permitir o registro de membros, facilitando o acompanhamento e a análise de desempenho.
 
+- **Gerenciar Atividades:**
+  - Permitir o registro e a visualização das atividades realizadas pelos membros, facilitando o acompanhamento e a análise de desempenho.
+
+- **Acompanhar Projetos:**
+  - Integrar informações sobre projetos em andamento, possibilitando a visualização de tarefas e responsabilidades de cada membro.
+
