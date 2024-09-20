@@ -1,4 +1,6 @@
 # Planejamento do Projeto
+![368691769-54dec078-c531-416b-8d9f-1ebefb2886ea](https://github.com/user-attachments/assets/336e16ec-4371-4b4c-bc41-1d8d0d3347b6)
+
 
 O desenvolvimento do projeto será dividido nas seguintes etapas:
 
