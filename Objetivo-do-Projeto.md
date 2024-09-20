@@ -1,11 +1,12 @@
 # Objetivo do Projeto
-![368691769-54dec078-c531-416b-8d9f-1ebefb2886ea](https://github.com/user-attachments/assets/e4971cfe-276d-4d79-b096-5924d142572a)
+![368691769-54dec078-c531-416b-8d9f-1ebefb2886ea](https://github.com/user-attachments/assets/d319b79a-8405-48b9-8585-d9d8d1a354ea)
 
 
-O **Projeto de Acesso e Restrições do NumbERS** visa:
+O **Projeto de Acesso e Restrições do NumbERS** tem como objetivos principais:
 
-- **Gerenciar o Acesso:** Controlar o acesso dos membros ao laboratório.
-- **Organizar Atividades:** Monitorar as atividades realizadas pelos membros.
-- **Acompanhar Projetos:** Gerenciar os projetos em que os membros estão envolvidos.
+- **Gerenciar o Acesso:**
+  - Controlar e monitorar o acesso dos membros ao laboratório, garantindo segurança e controle.
+  
+- **Organizar Atividades:**
+  - Permitir o registro de membros, facilitando o acompanhamento e a análise de desempenho.
 
-Com isso, buscamos promover uma colaboração eficiente e um ambiente de trabalho organizado.
